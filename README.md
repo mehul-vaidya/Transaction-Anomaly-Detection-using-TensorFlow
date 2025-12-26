@@ -3,6 +3,9 @@
 ## Overview
 This project implements an end-to-end unsupervised deep learning system to detect anomalous financial transactions. It uses an Autoencoder neural network trained on normal transaction patterns and identifies anomalies based on reconstruction error.
 
+even though there is label column in dataset, it is still unsupervised because we are not using this column in training
+training is done on normal data and testing is done on full data (normal +anamoly)
+
 ## Problem Statement
 In financial systems, labeled fraud data is scarce and imbalanced. This project addresses the problem by using unsupervised learning to detect abnormal transactions without relying on labeled data.
 
